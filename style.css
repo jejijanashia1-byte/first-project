@@ -1,0 +1,53 @@
+body {
+  background-color: #0f2539;
+}
+div {
+  background-color: blanchedalmond;
+  padding: 20px;
+}
+.p1 {
+  background-color: blue;
+}
+.p2 {
+  background-color: blueviolet;
+  font-size: 30px;
+  color: red;
+}
+.red-div {
+  background-color: red;
+  margin-top: 50px;
+  width: 600px;
+  height: 300px;
+  border-radius: 30px;
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: center;
+  align-items: center;
+}
+h4 {
+  background-color: white;
+  border: 5px dotted black;
+  width: 80px;
+  height: 80px;
+  border-radius: 100%;
+}
+h3 {
+  background-color: green;
+  color: white;
+  border: 10px dotted black;
+  width: 150px;
+  height: 150px;
+  border-radius: 100%;
+}
+.green {
+  color: green;
+}
+.black {
+  color: black;
+}
+h1 {
+  background-color: aqua;
+}
+a {
+  text-decoration: none;
+}
